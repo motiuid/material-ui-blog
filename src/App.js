@@ -72,11 +72,18 @@ function App() {
     <div className="App">
       <AppBar className={classes.appBar} position="static">
         <Toolbar>
-          <Typography variant="h6" color="primary" >
+          <Typography variant="h6" color="primary" style={{ flexGrow: 1 }}>
             Blog
-            {routes()}
-            <Link to="/home">Home</Link>
           </Typography>
+          <Box style={{ display: 'flex', gap: '20px' }}>
+            <Link to="/home" style={{ textDecoration: 'none', color: '#3f51b5', fontWeight: 'bold' }}>
+              Home
+            </Link>
+            <Link to="/algorithms" style={{ textDecoration: 'none', color: '#3f51b5', fontWeight: 'bold' }}>
+              Algorithms
+            </Link>
+          </Box>
+          {routes()}
         </Toolbar>
       </AppBar>
       <Box className={classes.hero}>
